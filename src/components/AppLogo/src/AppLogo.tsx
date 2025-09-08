@@ -17,7 +17,7 @@ const AppLogo: FC = () => {
           <span>
             <UserOutlined />
           </span>
-          <span>React Admin System</span>
+          <span>JLMart Admin</span>
         </Space>
       </div>
       {/* <img className={styles['logo-img']} src={logoImg} alt='logo' />

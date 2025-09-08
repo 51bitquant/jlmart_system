@@ -95,7 +95,7 @@ const LoginPage: FC = () => {
         <div className={styles['login-box-title']}>
           {/* <img src={logoIcon} alt='icon' /> */}
           <UserOutlined className={styles['login-icon']} />
-          <p>React Admin System</p>
+          <p>JLMart Admin</p>
         </div>
         <Form
           form={form}
